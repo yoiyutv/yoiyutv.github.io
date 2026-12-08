@@ -10,7 +10,7 @@
 <body>
 <main>
 <h1>개인정보처리방침</h1>
-<p class="sub">YOIU Studio · 시행일 2026년 12월 7일</p>
+<p class="sub">YOIU Studio · 시행일 2026년 12월 8일</p>
 <nav><a href="index.html">요이유 홈</a><a href="terms.html">이용약관</a><a href="#en">English</a></nav>
 
 <h2>1. YouTube API 서비스 사용</h2>
@@ -21,10 +21,10 @@
 <h2>2. 접근하는 정보</h2>
 <p>스튜디오는 사용자가 Google 로그인 화면에서 허용한 세 가지 권한만 씁니다.</p>
 <ul>
-  <li><b>YouTube 동영상 관리</b>(youtube.upload): 연결된 채널에 영상을 올리고, 그 영상의 제목·설명·태그·공개 범위·예약 공개 시각을 정합니다.</li>
-  <li><b>YouTube 계정 관리</b>(youtube.force-ssl): 연결된 채널의 이름과 ID, 채널에 올린 영상 목록과 공개 수치(조회수·좋아요·댓글 수),
+  <li><b>YouTube 동영상 관리</b>(youtube.upload): 연결된 채널에 영상을 올리고, 그 영상의 제목·설명·태그·썸네일·공개 범위·예약 공개 시각을 정합니다.</li>
+  <li><b>YouTube 계정 관리</b>(youtube.force-ssl): 연결된 채널의 이름과 ID, 채널에 올린 영상 목록과 공개 수치(조회수·좋아요·댓글 수), 방금 올린 영상의 처리 상태(썸네일을 넣을 때를 알기 위해),
     그 영상들에 달린 댓글을 읽습니다. 댓글은 작성자의 공개 표시 이름·프로필 사진·내용·작성 시각·좋아요 수를 운영자에게 보여 주는 데만 씁니다.
-    이 권한은 수정과 삭제도 허용하지만, 스튜디오는 읽기에만 쓰며 댓글을 쓰거나 지우거나 영상을 지우지 않습니다.</li>
+    이 권한으로 스튜디오가 바꾸는 것은 운영자가 요청할 때 스튜디오로 올린 영상의 제목·설명·태그뿐이며, 댓글을 쓰거나 지우거나 영상을 지우지 않습니다.</li>
   <li><b>YouTube 분석 보기</b>(yt-analytics.readonly): 연결된 채널 영상의 집계 지표(조회수, 시청 시간, 평균 시청 비율, 시청 지속 곡선,
     좋아요·공유 수, 늘어난 구독자 수)를 읽어 어떤 장면에서 시청자가 떠나는지 봅니다. 개별 시청자를 알아볼 수 있는 정보는 받지 않습니다.</li>
 </ul>
@@ -33,7 +33,9 @@
 <h2>3. 저장하는 정보</h2>
 <ul>
   <li><b>인증 토큰</b>: Google이 발급한 OAuth 토큰을 운영자 컴퓨터의 로컬 파일에 저장합니다. 이 파일은 운영자 계정만 읽을 수 있습니다.</li>
-  <li><b>업로드 기록</b>: 같은 영상을 두 번 올리지 않도록, 올린 영상의 YouTube 영상 ID, 업로드 시각, 영상 파일의 해시를 운영자 컴퓨터에 남깁니다.</li>
+  <li><b>업로드 기록</b>: 같은 영상을 두 번 올리지 않도록, 올린 영상의 YouTube 영상 ID, 업로드 시각, 영상 파일의 해시를 운영자 컴퓨터에 남깁니다.
+    공개된 영상의 렌더 파일을 며칠 뒤 정리하고 YouTube에서 지운 영상을 다시 올릴 수 있도록, 그 영상이 공개된 것을 처음 확인한 시각과
+    YouTube에서 지워진 것을 확인한 시각도 함께 남깁니다.</li>
   <li><b>연결 기록</b>: 스튜디오 밖에서 올린 영상을 운영자가 에피소드에 연결하면, 그 영상의 ID·제목·공개 범위·게시 시각을 업로드 기록에 함께 남깁니다.</li>
   <li>채널 정보, 공개 수치, 분석 지표, 댓글은 화면에 표시할 때만 불러와 스튜디오의 메모리에 몇 분(댓글 2분, 그 밖에는 10분) 동안만 두며,
     디스크에 쓰지 않습니다. 스튜디오를 끄면 사라집니다.</li>
@@ -65,7 +67,7 @@ YouTube에서 읽은 지표와 댓글은 디스크에 남지 않으므로 따로
 <hr>
 
 <h1 id="en">Privacy Policy</h1>
-<p class="sub">YOIU Studio · Effective December 7, 2026</p>
+<p class="sub">YOIU Studio · Effective December 8, 2026</p>
 
 <h2>1. Use of YouTube API Services</h2>
 <p>YOIU Studio ("the Studio") uses YouTube API Services. By using the Studio you are also subject to the
@@ -78,8 +80,8 @@ The Studio is an internal tool used only by the operator of the YOIU channel for
   <li><b>Manage your YouTube videos</b> (youtube.upload): to upload videos to the connected channel and set their title, description, tags, privacy status and scheduled publish time.</li>
   <li><b>Manage your YouTube account</b> (youtube.force-ssl): to read the connected channel's name and ID, the list of its videos with their public
     counts (views, likes, comment count), and the comments on those videos. Comments, with the commenter's public display name, profile picture,
-    text, time and like count, are only shown to the operator. This permission also allows editing and deleting, but the Studio uses it only to read:
-    it does not post or delete comments or delete videos.</li>
+    text, time and like count, are only shown to the operator. The only change the Studio makes with this permission is, when the operator asks,
+    updating the title, description and tags of videos it uploaded; it does not post or delete comments or delete videos.</li>
   <li><b>View YouTube Analytics reports</b> (yt-analytics.readonly): to read aggregate metrics for the connected channel's videos (views, watch time,
     average percentage viewed, audience retention, likes, shares, subscribers gained) and see where viewers leave. It receives no data that identifies individual viewers.</li>
 </ul>
@@ -88,7 +90,9 @@ The Studio is an internal tool used only by the operator of the YOIU channel for
 <h2>3. Information we store</h2>
 <ul>
   <li><b>Authorization token</b>: the OAuth token issued by Google is stored in a local file on the operator's computer, readable only by the operator's account.</li>
-  <li><b>Upload log</b>: to avoid uploading the same video twice, the YouTube video ID, upload time and a hash of the video file are kept on the operator's computer.</li>
+  <li><b>Upload log</b>: to avoid uploading the same video twice, the YouTube video ID, upload time and a hash of the video file are kept on the operator's computer.
+    So that render files of public videos can be cleared after a few days, and a video deleted on YouTube can be uploaded again, the log also notes
+    when the video was first seen public and when it was found deleted on YouTube.</li>
   <li><b>Link records</b>: when the operator links a video uploaded outside the Studio to an episode, its video ID, title, privacy status and publish time are kept in the upload log.</li>
   <li>Channel details, public counts, analytics metrics and comments are fetched when shown and held in the Studio's memory for a few minutes
     (2 minutes for comments, 10 minutes otherwise). They are not written to disk and are gone when the Studio stops.</li>
